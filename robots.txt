@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://applesquare-suwon.brandrium.kr/sitemap.xml
+
+#DaumWebMasterTool:960280c4024604f6b0ff352212533a1222821172544daa67627b158a8e1215ce:i3Hu0ijEVrd9Rc8kwQ372g==
